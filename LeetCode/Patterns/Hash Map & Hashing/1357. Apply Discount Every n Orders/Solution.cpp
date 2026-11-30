@@ -13,7 +13,7 @@ public:
     
     double getBill(vector<int> product, vector<int> amount) {
         count++;
-        int bill=0;
+        d bill=0;
         for(int i=0;i<product.size();i++){
             bill+=amount[i]*mp[product[i]];
         }

@@ -8,8 +8,8 @@
 Array, Hash Table, Sliding Window
 
 ### 🚀 Performance
-- **Runtime:** 125 ms
-- **Memory:** 142.2 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 

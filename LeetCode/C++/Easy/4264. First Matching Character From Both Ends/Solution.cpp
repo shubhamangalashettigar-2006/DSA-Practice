@@ -5,7 +5,7 @@ public:
         int i=0;
         int j=n-1;
         while(i<=j){
-            if(s[i]==s[n-i-1]){
+            if(s[i]==s[j]){
                 return i;
             }
             else {

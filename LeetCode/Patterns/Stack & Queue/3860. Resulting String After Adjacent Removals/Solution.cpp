@@ -4,7 +4,7 @@ public:
         stack<char> st;
         int n=s.length();
         for(int i=0;i<n;i++){
-            if(!st.empty()&&(st.top()==s[i]-1 ||st.top()==s[i]+1||st.top()==s[i]+25||st.top()==s[i]-26)){
+            if(!st.empty()&&(st.top()==s[i]-1 ||st.top()==s[i]+1||st.top()==s[i]+25||st.top()==s[i]-25)){
                 st.pop();
             }
             else{

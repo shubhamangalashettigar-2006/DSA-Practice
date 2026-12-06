@@ -1,6 +1,6 @@
 # 📝 300. Longest Increasing Subsequence (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/longest-increasing-subsequence/?envType=problem-list-v2&envId=binary-search)
+🔗 [Problem Link](https://leetcode.com/problems/longest-increasing-subsequence/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
@@ -17,7 +17,7 @@ Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence
 
 Given an integer array  `nums` , return  *the length of the longest  **strictly increasing***  ***subsequence*** .
 
-OriginalC++ **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [10,9,2,5,3,7,101,18]

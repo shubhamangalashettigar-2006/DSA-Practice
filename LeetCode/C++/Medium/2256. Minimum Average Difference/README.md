@@ -1,6 +1,6 @@
 # 📝 2256. Minimum Average Difference (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/minimum-average-difference)
+🔗 [Problem Link](https://leetcode.com/problems/minimum-average-difference/?envType=daily-question&envId=2026-12-08)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 

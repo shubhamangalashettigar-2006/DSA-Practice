@@ -1,6 +1,6 @@
 # 📝 Replace Elements in an Array (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/replace-elements-in-an-array/?envType=daily-question&envId=2026-12-10)
+🔗 [Problem Link](https://leetcode.com/problems/replace-elements-in-an-array)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 

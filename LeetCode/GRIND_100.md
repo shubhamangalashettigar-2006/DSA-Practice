@@ -89,7 +89,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Implement Trie (Prefix Tree)
 
 ### 📂 Dynamic Programming
-- [x] [Climbing Stairs](./C++/Easy/70. Climbing Stairs/)
+- [x] [Climbing Stairs](./C++/Easy/Climbing Stairs/)
 - [ ] Coin Change
 - [ ] Word Break
 - [x] [Longest Increasing Subsequence](./C++/Medium/300. Longest Increasing Subsequence/)

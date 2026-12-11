@@ -29,7 +29,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Reverse Bits
 
 ### 📂 Dynamic Programming
-- [x] [Climbing Stairs](./C++/Easy/70. Climbing Stairs/)
+- [x] [Climbing Stairs](./C++/Easy/Climbing Stairs/)
 - [ ] Coin Change
 - [x] [Longest Increasing Subsequence](./C++/Medium/300. Longest Increasing Subsequence/)
 - [ ] Longest Common Subsequence

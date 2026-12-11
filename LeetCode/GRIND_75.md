@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 19 / 75 (25.3%)
+- **Completed:** 20 / 75 (26.7%)
 
 ---
 
@@ -29,7 +29,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Reverse Bits
 
 ### 📂 Dynamic Programming
-- [ ] Climbing Stairs
+- [x] [Climbing Stairs](./C++/Easy/Climbing Stairs/)
 - [ ] Coin Change
 - [x] [Longest Increasing Subsequence](./C++/Medium/300. Longest Increasing Subsequence/)
 - [ ] Longest Common Subsequence

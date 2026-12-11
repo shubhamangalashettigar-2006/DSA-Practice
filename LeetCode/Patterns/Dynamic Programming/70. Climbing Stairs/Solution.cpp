@@ -2,7 +2,7 @@ class Solution {
 public:
     int climbStairs(int n) {
        if(n<=2){
-        return 2;
+        return n;
        } 
        int pr2=1;
        int pr1=2;

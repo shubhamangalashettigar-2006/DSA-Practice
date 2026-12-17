@@ -15,30 +15,50 @@ public:
             }
         }
 
-        int ans=2;
-        for(int i=0;i<n;i++){
-            if(i>0){
-                ans=max(ans,left[i-1]+1);
-            }
-            if(i<n-1){
-                ans=max(ans,right[i+1]+1);
-            }
-            if(i>0 && i<n-1){
-                int diff=nums[i+1]-nums[i-1];
-                if(diff % 2==0){
-                    int d=diff/2;
-                    int l=1;
-                    int r=1;
-                    if(i>=2&& nums[i-1]-nums[i-2]==d){
-                        l=left[i-1];
-                    }
-                    if(i+2<n && nums[i+2]-nums[i+1]){
-                        r=right[i+1];
-                    }
-                    ans=max(ans,l+r+1);
-                    }
-            }
-        }
-        return min(ans,n);
+
+    int ans = 2;
+
+    for(int i=0; i<n; i++){
+
+
+    if(i>0){
+    int d = 0;
+
+    if(i>=2){
+    d = nums[i-1]-nums[i-2];
+    ans = max(ans, left[i-1]+1);
     }
-};
+    else {
+    ans = max(ans, 2);
+    }
+    }
+
+    // Replace current element and extend right
+    if(i<n-1){
+    ans = max(ans, right[i+1]+1);
+    }
+
+    // Join left and right
+    if(i>0 && i<n-1){
+    int diff = nums[i+1]-nums[i-1];
+
+    if(diff%2==0){
+    int d=diff/2;
+    int l=1, r=1;
+
+    if(i>=2 && nums[i-1]-nums[i-2]==d){
+    l=left[i-1];
+    }
+
+    if(i+2<n && nums[i+2]-nums[i+1]==d){
+    r=right[i+1];
+    }
+
+    ans=max(ans,l+r+1);
+    }
+    }
+    }
+
+    return min(ans,n);
+    }
+    };

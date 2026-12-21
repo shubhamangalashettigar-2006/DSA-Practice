@@ -1,6 +1,6 @@
 # 📝 Check if Array Is Sorted and Rotated (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/)
+🔗 [Problem Link](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/editorial/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 

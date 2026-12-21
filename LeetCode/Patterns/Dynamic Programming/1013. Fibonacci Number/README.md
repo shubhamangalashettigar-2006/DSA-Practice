@@ -8,8 +8,8 @@
 Math, Dynamic Programming, Recursion, Memoization
 
 ### 🚀 Performance
-- **Runtime:** 14 ms
-- **Memory:** 7.7 MB
+- **Runtime:** 1 ms
+- **Memory:** 7.5 MB
 
 ---
 

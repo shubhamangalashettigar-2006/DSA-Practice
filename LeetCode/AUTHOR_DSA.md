@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 46 / 238 (19.3%)
+- **Completed:** 47 / 238 (19.7%)
 
 ---
 
@@ -48,7 +48,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 ### 📂 MODULE  2.7: SERIES, FACTORIAL & NUMBER
 - [ ] Factorial Trailing Zeroes
 - [ ] Nim Game
-- [ ] Fibonacci Number
+- [x] [Fibonacci Number](./C++/Easy/Fibonacci Number/)
 - [ ] N-th Tribonacci Number
 - [ ] Clumsy Factorial
 - [ ] Arranging Coins

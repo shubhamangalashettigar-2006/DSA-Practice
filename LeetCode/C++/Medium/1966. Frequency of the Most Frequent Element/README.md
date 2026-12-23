@@ -8,8 +8,8 @@
 Array, Binary Search, Greedy, Sliding Window, Sorting, Prefix Sum
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 42 ms
+- **Memory:** 105.8 MB
 
 ---
 

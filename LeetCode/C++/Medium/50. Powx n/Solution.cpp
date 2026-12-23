@@ -12,7 +12,7 @@ public:
     }
     double myPow(double x, int n) {
         long long power=n;
-        if(n<0){
+        if(power<0){
             x=1/x;
             power=-power;
         }
